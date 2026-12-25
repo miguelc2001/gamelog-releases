@@ -23,10 +23,10 @@ pass a signature check.
 ## Features
 
 - Search for games and add them with cover, release year, genres and platforms
-- Statuses: playing, plan to play, finished, dropped and wishlist, with start and finish dates
+- Statuses from wishlist and plan to play to playing, on hold, dropped, finished and completed, with start and finish dates
 - A backlog you put in order by dragging or with the keyboard
 - Ratings with half stars, hours played, notes and the platform you play on
-- Stats: games per status, year and platform, average rating and hours
+- Stats: games finished per year, by status, top genres and top platforms, average rating and hours
 - Import and export as JSON or CSV
 - Four styles (Minimal, Launcher, Soft and Sharp), each in light and dark
 
